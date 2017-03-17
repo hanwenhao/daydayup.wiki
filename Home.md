@@ -6,6 +6,6 @@ Welcome to the daydayup wiki!
 ===
 **预算编审**
 
-square
+* square
 
 
